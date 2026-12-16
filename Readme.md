@@ -1,7 +1,7 @@
 # Личный проект «Шесть городов»
 
 * Студент: [Дарья Чиркова](https://up.htmlacademy.ru/react-individual/3/user/2619085).
-* Наставник: `Неизвестно`.
+* Наставник: [Юлия Волкова](https://htmlacademy.ru/profile/id423707).
 
 ---
 
